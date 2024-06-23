@@ -1,10 +1,15 @@
 ## List methods
 ### Sorting in place
-`list.sort(reverse=True|False, key=myFunc)`
+```
+list.sort(reverse=True|False, key=myFunc)
+```
 
 ### Returning a new sorted list
 ```
+# Example 1
 sortedList = sorted(mylist, key=myFunc)
+
+# Example 2
 sortedList = sorted(myList, key=lambda x: x[0])
 ```
 
