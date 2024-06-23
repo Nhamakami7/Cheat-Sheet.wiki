@@ -1,5 +1,3 @@
-Welcome to the Cheat-Sheet wiki!
-
 ### Deque (stack, queue, deque):
 ```
 # Initialization
