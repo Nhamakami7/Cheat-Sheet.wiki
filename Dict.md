@@ -1,4 +1,3 @@
-### Dict
 Initialization
 ```
 d = dict()
