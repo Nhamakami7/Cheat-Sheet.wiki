@@ -1,4 +1,9 @@
 ## List methods
+### Deep copy
+```
+copiedList = list[:]
+```
+
 ### Sorting in place
 ```
 list.sort(reverse=True|False, key=myFunc)
