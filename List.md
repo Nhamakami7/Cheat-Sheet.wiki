@@ -35,4 +35,24 @@ def compare(item1, item2):
 from functools import cmp_to_key
 sortedList = sorted(mylist, key=cmp_to_key(compare))
 ```
+### Insertion
+```
+my_list = [1, 2, 3, 4]
+my_list.insert(index, element)
+```
+### Deletion
+```
+my_list.remove(2) # Removes first occurrence of value
+my_list.pop(i) # Removes element at index i
+```
+### Replacement
+```
+# Direct assignment
+my_list[1] = 'a'
 
+# Slicing
+my_list[1:3] = ['x', 'y']
+
+# List comprehension
+my_list = ['a' if x == 2 else x for x in my_list]
+```
