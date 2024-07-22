@@ -17,4 +17,11 @@ Popping and pushing at the same time
 heapq.heapreplace(heap, item) # Pops and returns smallest item from heap and also pushes new item
 ```
 Custom comparison
-- if passing in tuple, first element is priority and defines sort order
+- If passing in tuple, first element is priority and defines sort order
+- If passing in ListNode:
+```
+def listnode_lt(self, other):
+ return self.val < other.val
+
+ListNode.__lt__ = listnode_lst
+```
